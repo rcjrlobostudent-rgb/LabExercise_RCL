@@ -1,0 +1,21 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Homepage</title>
+  <link rel="stylesheet" href="{% static 'salesapp/styles.css' %}">
+</head>
+<body>
+  <div class="container">
+    <h1>Homepage</h1>
+    <p>Welcome — it works.</p>
+    <nav>
+      <a href="{% url 'login' %}">Login</a>
+      <a href="{% url 'about' %}">About</a>
+      <a href="{% url 'contact' %}">Contact</a>
+    </nav>
+    <footer>© Your Project</footer>
+  </div>
+</body>
+</html>
